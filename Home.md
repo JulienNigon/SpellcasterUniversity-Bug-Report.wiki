@@ -1,6 +1,9 @@
 Welcome to the SpellcasterUniversity-Bug-Report wiki!
 
-**Version list : **
+
+***
+
+Version list :
 *         ...
 *         0.55 Art to Play Edition
 *         0.56 Toulouse Game Show Edition
@@ -9,3 +12,5 @@ Welcome to the SpellcasterUniversity-Bug-Report wiki!
 *         0.62 Mass Spellbook
 *         0.63 Sorcerer of Wyrm Valley
 *         0.64 True Staff
+
+***
