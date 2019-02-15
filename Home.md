@@ -12,6 +12,7 @@ Version list :
 *         0.62 Mass Spellbook
 *         0.63 Sorcerer of Wyrm Valley
 *         0.64 True Staff
+*         0.65 Ungrateful Orcs
 
 ***
 
