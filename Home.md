@@ -8,3 +8,4 @@ Version list :
 *         0.61 Save for the brave
 *         0.62 Mass Spellbook
 *         0.63 Sorcerer of Wyrm Valley
+*         0.64 True Staff
