@@ -1,1 +1,0 @@
-![](https://ksr-ugc.imgix.net/assets/023/161/478/12f62fdc5261899153c0837a9e695037_original.png?ixlib=rb-1.1.0&w=639&fit=max&v=1541517958&auto=format&gif-q=50&lossless=true&s=dc70ecd66818d034ee16a17fa7d51987)
