@@ -13,7 +13,7 @@ Version list :
 *         0.63 Sorcerer of Wyrm Valley
 *         0.64 True Staff
 *         0.65 Ungrateful Orcs
-*         0.66 Dragon Storm
+*         [0.66 Dragon Storm](https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/Dragon-Storm-0.66)
 
 
 ***
