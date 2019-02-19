@@ -1,9 +1,7 @@
-Welcome to the SpellcasterUniversity-Bug-Report wiki!
-
 
 ***
 
-Version list :
+## Version list :
 ### ...
 ### 0.55 Art to Play Edition
 ### 0.56 Toulouse Game Show Edition
