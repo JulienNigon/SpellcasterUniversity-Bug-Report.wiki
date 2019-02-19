@@ -31,6 +31,8 @@
 * Add condition description for cursus ending
 * Reverse scrolling for student future board
 * Remove tooltip on future for student future board
-
+* Hat are now correctly outlined
+* Elevator corrected for dolmen
+* Teacher spot corrected for cloister
 
 
