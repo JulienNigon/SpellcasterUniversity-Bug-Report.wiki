@@ -34,5 +34,6 @@
 * Hat are now correctly outlined
 * Elevator corrected for dolmen
 * Teacher spot corrected for cloister
-
+* Fix tree in cloister
+* Alchemy components text added
 
