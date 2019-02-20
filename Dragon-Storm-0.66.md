@@ -36,4 +36,4 @@
 * Teacher spot corrected for cloister
 * Fix tree in cloister
 * Alchemy components text added
-
+* Teacher mind fixed
