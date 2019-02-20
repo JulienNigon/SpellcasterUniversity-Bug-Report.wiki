@@ -39,3 +39,4 @@
 * Teacher mind fixed
 * Artefact type logo (on cards) position fixed
 * Artefact icon colored according to slot disponibility
+* Entry room elevator fixed
