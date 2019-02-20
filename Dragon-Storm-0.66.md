@@ -37,3 +37,5 @@
 * Fix tree in cloister
 * Alchemy components text added
 * Teacher mind fixed
+* Artefact type logo (on cards) position fixed
+* Artefact icon colored according to slot disponibility
