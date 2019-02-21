@@ -43,3 +43,6 @@
 * Entry room elevator fixed
 * Staff members are not professor now
 * Fix game reloading
+* Limit card generation to 2 in hand
+* Fix terraforming width
+* Stats book page fliping fix
