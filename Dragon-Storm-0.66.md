@@ -46,3 +46,5 @@
 * Limit card generation to 2 in hand
 * Fix terraforming width
 * Stats book page fliping fix
+* Text size for goals on stat book
+* Sols extérieurs améliorés
