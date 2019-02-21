@@ -48,3 +48,4 @@
 * Stats book page fliping fix
 * Text size for goals on stat book
 * Sols extérieurs améliorés
+* New room **Time Hall**
