@@ -15,6 +15,7 @@
 * **Pyre** effect added
 * New decoration **Coat of arms**
 * **Orc Banner** text added
+* Fix english **big hourglass** text
 * Option menu fixed
 * University coat of arms in front of UI in save menu
 * All save data shown in the new load game menu
@@ -41,3 +42,4 @@
 * Artefact icon colored according to slot disponibility
 * Entry room elevator fixed
 * Staff members are not professor now
+* Fix game reloading
