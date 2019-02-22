@@ -49,3 +49,6 @@
 * Text size for goals on stat book
 * Sols extérieurs améliorés
 * New room **Time Hall**
+* "Vegetal bed" is now selectable
+* Sound effect added on various GUI elment
+* Standard og text for all professor
