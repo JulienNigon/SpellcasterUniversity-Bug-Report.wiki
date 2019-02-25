@@ -51,4 +51,6 @@
 * New room **Time Hall**
 * "Vegetal bed" is now selectable
 * Sound effect added on various GUI elment
-* Standard og text for all professor
+* Standard log text for all professor slot
+* Custom log text for all students slot
+
