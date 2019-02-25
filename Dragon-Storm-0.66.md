@@ -53,4 +53,9 @@
 * Sound effect added on various GUI elment
 * Standard log text for all professor slot
 * Custom log text for all students slot
+* Smarter graphs
+* Smoothier camera
+* Camera no more impacted by game speed
+* Improved slot for upgrading room
+* Tutorial reset enabled
 
