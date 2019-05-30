@@ -12,6 +12,12 @@
 ### 0.64 True Staff
 ### 0.65 Ungrateful Orcs
 ### [0.66 Dragon Storm](https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/Dragon-Storm-0.66)
+### 0.67 Mad Warlock
+### 0.68 Muddy Druid
+### 0.69 Flying Barbarian
+### 0.70 Blinking Psionic
+### 0.71 Angry Monk
+### 0.72 Sky Enchantress
 
 
 
