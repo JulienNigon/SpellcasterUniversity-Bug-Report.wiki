@@ -18,6 +18,7 @@
 ### 0.70 Blinking Psionic
 ### 0.71 Angry Monk
 ### 0.72 Sky Enchantress
+### 0.73 Stupid Kobold
 
 
 
