@@ -20,7 +20,7 @@
 ### 0.72 Sky Enchantress
 ### [0.73 Stupid Kobold](https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/0.73-Stupid-Kobold)
 ### [0.74 Swamp Hag](https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/0.74-Swamp-Hag)
-### [0.75 Shadow Empress] (https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/0.75-Shadow-Empress)
+### [0.75 Shadow Empress](https://github.com/JulienNigon/SpellcasterUniversity-Bug-Report/wiki/0.75-Shadow-Empress)
 
 
 
