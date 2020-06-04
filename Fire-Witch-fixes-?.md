@@ -1,4 +1,4 @@
-* 
+* New : portrait variations according to reputations for main factions
 ***
 * 
 ***
