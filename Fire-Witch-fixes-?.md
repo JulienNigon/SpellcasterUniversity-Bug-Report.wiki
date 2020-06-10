@@ -1,5 +1,7 @@
-* New : portrait variations according to reputations for main factions
+* New : portrait variations according to reputations for main factions.
 ***
 * 
 ***
-* Fix : retribution classroom fixed
+* Fix : remove a bug preventing you from winning the game in no-challenge mode.
+* Fix : retribution classroom fixed.
+* Fix : decrease in the duration of studies in the Time Room fixed.
