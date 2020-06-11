@@ -10,3 +10,6 @@
 * Fix: the Evil Advance Gauge can be deployed or retracted even when paused.
 * Fix: typos.
 * Fix: the text of the scriptorium-enhancing grimoire indicates a 30% bonus and not 15% as it should.
+* Fix: the "Devotion" buff now describes the effect correctly.
+* Fix: it is no longer possible to have four objectives.
+* Fix: removed the bug that makes you get two curses at the end of a level.
