@@ -9,3 +9,4 @@
 * Fix: special portrait elements now appear on all character sheets.
 * Fix: the Evil Advance Gauge can be deployed or retracted even when paused.
 * Fix: typos.
+* Fix: the text of the scriptorium-enhancing grimoire indicates a 30% bonus and not 15% as it should.
