@@ -1,6 +1,7 @@
 * New: portrait variations according to reputations for main factions.
 ***
 * Balance: prestige slowly degrades over time when it is high (roughly 1/60 per month).
+* Balance: reduces card productivity of the "Causal Loop" enhancement by 25%.
 ***
 * Fix: remove a bug preventing you from winning the game in no-challenge mode.
 * Fix: retribution classroom fixed.
@@ -13,3 +14,4 @@
 * Fix: the "Devotion" buff now describes the effect correctly.
 * Fix: it is no longer possible to have four objectives.
 * Fix: removed the bug that makes you get two curses at the end of a level.
+* Fix: the "causal loop" improvement is no longer affected by room efficiency.
