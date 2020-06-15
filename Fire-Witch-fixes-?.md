@@ -16,3 +16,4 @@
 * Fix: it is no longer possible to have four objectives.
 * Fix: removed the bug that makes you get two curses at the end of a level.
 * Fix: the "causal loop" improvement is no longer affected by room efficiency.
+* Fix: selecting a teacher via his or her classroom menu works even after reloading a savegame.
