@@ -17,6 +17,7 @@
 * Équilibrage : augmente de 30% environ l'effet de la bénédiction du dragon violet
 * Équilibrage : augmente de 30% environ l'effet de la bénédiction du dragon blanc
 * Équilibrage : augmente de 30% environ l'effet de la bénédiction du dragon turquoise
+* Équilibrage : la **Malédiction sanglante** accélère la perte de réputation de 20% au lieu de 10%
 ***
 
 * Correctif : correction d'un bug qui faisait consommer énormément de ressource CPU à l'affichage de la date en jeu.
