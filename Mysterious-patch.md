@@ -2,7 +2,7 @@
 
 ***
 
-* Équilibrage :
+* Équilibrage : les chances de gagner le trait héroïque grâce à la Statue héroïque passent de 3% à 4%
 
 ***
 
