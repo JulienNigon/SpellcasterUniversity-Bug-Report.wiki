@@ -8,6 +8,7 @@
 * Équilibrage : double l'effet du trait **Ringard**
 * Équilibrage : double l'effet du trait **Laid**
 * Équilibrage : double l'effet du trait **Agressif**
+* Équilibrage : double l'effet du trait **Inébranlable**
 ***
 
 * Correctif : correction d'un bug qui faisait consommer énormément de ressource CPU à l'affichage de la date en jeu.
