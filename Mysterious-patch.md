@@ -2,10 +2,11 @@
 
 ***
 
-* Equilibrage :
+* Équilibrage :
 
 ***
 
 * Correctif : correction d'un bug qui faisait consommer énormément de ressource CPU à l'affichage de la date en jeu.
 * Correctif : affichage de la fiche étudiant n'apparaît pas avec de mauvaises stats avant d'être mise à jour sur la première frame.
 * Correctif : dans toutes les langues (sauf français) corrige le manque d'un espace dans le texte de remise de diplôme.
+* Correctif : réduction du risque de blocage dans certaines cartes (en particulier la montagne et le volcan).
