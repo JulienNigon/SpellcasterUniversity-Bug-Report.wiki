@@ -9,6 +9,7 @@
 * Équilibrage : double l'effet du trait **Laid**
 * Équilibrage : double l'effet du trait **Agressif**
 * Équilibrage : double l'effet du trait **Inébranlable**
+* Équilibrage : double l'effet du trait **Résilient** (en dehors des donjons) 
 ***
 
 * Correctif : correction d'un bug qui faisait consommer énormément de ressource CPU à l'affichage de la date en jeu.
