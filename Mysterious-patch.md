@@ -2,7 +2,9 @@
 
 ***
 
-* Équilibrage : les chances de gagner le trait héroïque grâce à la Statue héroïque passent de 3% à 4%
+* Équilibrage : les chances de gagner le trait héroïque grâce à la **Statue héroïque** passent de 3% à 4%
+* Équilibrage : augmente de 25% l'efficacité des **Boîtes chauffantes du futur**
+* Équilibrage : augmente de 20% les effets (positifs et négatifs) de l'artefact **Tentacule**
 
 ***
 
@@ -10,3 +12,4 @@
 * Correctif : affichage de la fiche étudiant n'apparaît pas avec de mauvaises stats avant d'être mise à jour sur la première frame.
 * Correctif : dans toutes les langues (sauf français) corrige le manque d'un espace dans le texte de remise de diplôme.
 * Correctif : réduction du risque de blocage dans certaines cartes (en particulier la montagne et le volcan).
+* Correctif : optimisation générale en supprimant le fonctionnement en fond de certains outils de débogages inutiles
