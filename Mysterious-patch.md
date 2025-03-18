@@ -1,7 +1,3 @@
-* Nouveau :
-
-***
-
 * Équilibrage : les chances de gagner le trait héroïque grâce à la **Statue héroïque** passent de 3% à 4%
 * Équilibrage : augmente de 25% l'efficacité des **Boîtes chauffantes du futur**
 * Équilibrage : augmente de 20% les effets (positifs et négatifs) de l'artefact **Tentacule**
